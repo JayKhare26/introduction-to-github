@@ -1,0 +1,11 @@
+name: greeting  #workflow name
+on: push
+Jobs: 
+    greet:                          #jobName
+        runs-on: ubantu-latest      #runner
+        steps:
+            - name: Step1-print-Hello-World
+              run: echo "Hello world"
+
+
+
